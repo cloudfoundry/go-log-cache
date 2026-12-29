@@ -8,7 +8,7 @@ require (
 	github.com/blang/semver/v4 v4.0.0
 	github.com/grpc-ecosystem/grpc-gateway/v2 v2.35.0
 	github.com/onsi/ginkgo/v2 v2.40.3
-	github.com/onsi/gomega v1.47.3
+	github.com/onsi/gomega v1.47.5
 	google.golang.org/genproto/googleapis/api v0.0.0-20261214173527-5f09e1c32006
 	google.golang.org/grpc v1.86.0
 	google.golang.org/protobuf v1.36.12
